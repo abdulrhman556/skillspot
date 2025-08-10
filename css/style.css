@@ -1,0 +1,57 @@
+body{
+
+    background-image: url(./images/img.jpg);
+    display: flex;
+   justify-content: center;
+   height: 100vh;
+    align-items: center;
+
+}
+
+div 
+{
+
+padding: 15px 15px;
+display:flex ;
+text-align: center;
+border-radius: 10px;
+border: solid 2px darkgrey;
+}
+
+div input
+{
+
+    padding: 25px 15px;
+    display:flex ;
+    text-align: center;
+    border-radius: 10px;
+    border: solid 2px darkgrey;
+    margin-top: 25px ;
+    background: transparent;
+    color: white;
+    transition: background-color 0.3s ease, transform 0.3s ease, color 0.3s ease;
+}
+div input::placeholder {
+        background: transparent;
+
+    color: white;
+}
+
+div button
+{
+    margin-top: 20px;
+    border: none;
+    padding: 7px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: transparent;
+    border: solid 2px darkgrey;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+ div button:hover
+{
+  background-color: white;
+    color: black;
+    transform: translateY(-5px) scale(1.05);
+}
+
