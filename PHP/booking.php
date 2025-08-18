@@ -1,5 +1,5 @@
 <?php
-
+session_start();
 require_once __DIR__ . '/conect.php';
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['submit'])) {
@@ -35,16 +35,15 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['submit'])) {
 
 
 <nav class="navbar">
- <a href="../HTML/Home.html" class="logo">
-    <img src="../images/Home/logo.jpg" alt="My Logo">
-  </a>
-  <ul class="nav-links">
-        <li><a href="../HTML/Home.html">Home</a></li>
-        <li><a href="../HTML/about.html">About</a></li>
-        <li><a href="../HTML/myprogects.html">projects</a></li>
-        <li><a href="../PHP/booking.php">request_Progects</a></li>
-
-    </ul>
+  <div class="container">
+    <a href="../HTML/Home.html" class="logo">SkillSpot</a>
+<ul class="nav-links">
+    <li><a href="../HTML/Home.html">Home</a></li>
+    <li><a href="../HTML/about.html">About</a></li>
+    <li><a href="../PHP/myprogects.php">Projects</a></li>
+    <li><a href="../PHP/booking.php">Request Projects</a></li>
+</ul>
+  </div>
 </nav>
 
 <div class="form-container">
